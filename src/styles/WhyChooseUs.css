@@ -1,0 +1,109 @@
+.whyChoose {
+  background: #f4f5f7;
+  padding: 90px 0;
+}
+
+.whyContainer {
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.topSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 70px;
+  gap: 40px;
+}
+
+.leftContent {
+  flex: 1;
+}
+
+.label {
+  color: #ff8500;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  display: block;
+  margin-bottom: 18px;
+}
+
+.leftContent h2 {
+  font-size: 58px;
+  line-height: 1.15;
+  color: #08162e;
+  font-weight: 700;
+}
+
+.rightContent {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.rightContent p {
+  max-width: 420px;
+  color: #6d7a92;
+  font-size: 28px;
+  line-height: 1.5;
+}
+
+.gridSection {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 70px 120px;
+}
+
+.card {
+  position: relative;
+}
+
+.number {
+  font-size: 90px;
+  font-weight: 800;
+  color: rgba(0, 0, 0, 0.08);
+  margin-bottom: 10px;
+}
+
+.card h4 {
+  font-size: 32px;
+  color: #08162e;
+  margin-bottom: 14px;
+  font-weight: 700;
+}
+
+.card p {
+  color: #6d7a92;
+  line-height: 1.8;
+  font-size: 24px;
+  max-width: 500px;
+}
+
+@media (max-width: 992px) {
+  .topSection {
+    flex-direction: column;
+  }
+
+  .gridSection {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .leftContent h2 {
+    font-size: 42px;
+  }
+
+  .rightContent p {
+    font-size: 20px;
+  }
+
+  .card h4 {
+    font-size: 26px;
+  }
+
+  .card p {
+    font-size: 18px;
+  }
+}
